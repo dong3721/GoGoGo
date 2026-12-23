@@ -27,10 +27,7 @@
 
     <item android:title="@string/nav_menu_more">
         <menu>
-            <item
-                android:id="@+id/nav_update"
-                android:icon="@drawable/ic_menu_upgrade"
-                android:title="@string/nav_menu_upgrade" />
+            <!-- [hermes-patch] 私用版：移除升级入口，锁定当前版本 -->
             <item
                 android:id="@+id/nav_feedback"
                 android:icon="@drawable/ic_menu_feedback"
